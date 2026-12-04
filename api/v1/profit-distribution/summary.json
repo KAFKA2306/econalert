@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-11-26T23:19:10.104192+00:00",
+  "retrieved_at": "2026-12-04T08:41:06.994212+00:00",
   "corporate_profit_share": {
     "period": "2026-Q3",
     "corporate_profits_billion_usd_saar": 4915.491,
@@ -33,5 +33,5 @@
     "unit_profits_yoy_pct": 15.9,
     "unit_profits_qoq_annualized_pct": 39.1
   },
-  "source_fingerprint_sha256": "a94f28cf820942558a36a95eef29adbe297013702eba19a2e266feb1c0cf0604"
+  "source_fingerprint_sha256": "ba0da494d404da5173dd4169c5291e997011c03b6d83eb4dd51b265238eaaa62"
 }
