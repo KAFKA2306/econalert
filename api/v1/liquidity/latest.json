@@ -2,21 +2,17 @@
   "schema_version": 1,
   "publisher": "Federal Reserve Bank of St. Louis (FRED); individual source publishers vary",
   "dataset": "US financial market liquidity observations",
-  "retrieved_at": "2026-12-08T03:39:01.391742+00:00",
-  "observation_cutoff": "2026-12-08",
-  "source_signature": "d843be90a1a6c759934cf887220a79d378cd0635978d66a697e0083356ea31f8",
+  "retrieved_at": "2026-12-09T00:50:11.033915+00:00",
+  "observation_cutoff": "2026-12-09",
+  "source_signature": "9fcdb9fcc9018e0447a91251b3dfb3687af8f01eaa90d5c4c22efb526c8bbe0c",
   "series": {
     "SOFR": {
       "unit": "percent",
       "frequency": "daily",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2024-01-01",
-      "source_sha256": "2b3ca30627d91da60c69ea58fc1bc51d16318046ddbd6b919997bb70482e10e0",
+      "source_sha256": "7f8bb5074521f4cf7d7ed792ebc3b351271409077b24891493ee302f04c59c19",
       "observations": [
-        {
-          "date": "2026-04-30",
-          "value": 3.66
-        },
         {
           "date": "2026-05-01",
           "value": 3.64
@@ -612,18 +608,22 @@
         {
           "date": "2026-12-04",
           "value": 3.91
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.91
         }
       ],
       "latest": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "value": 3.91
       },
       "future_dated_rows_excluded": 0,
       "change_4w": {
-        "from_date": "2026-11-06",
-        "to_date": "2026-12-04",
-        "difference": 0.02,
-        "percent_change": 0.514139
+        "from_date": "2026-11-09",
+        "to_date": "2026-12-07",
+        "difference": 0.03,
+        "percent_change": 0.773196
       },
       "stale": false
     },
@@ -632,20 +632,8 @@
       "frequency": "daily",
       "source_url": "https://fred.stlouisfed.org/series/DFF",
       "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-01-01",
-      "source_sha256": "f0c4e0e5a1132f609179687f5d84d0b358c0c391c5fe81e2eb734c71d03def98",
+      "source_sha256": "03de9989fa68c942554fa4a4a10b2b8cbecdffe9a0ffee6e04d3eb1e55eff289",
       "observations": [
-        {
-          "date": "2026-07-08",
-          "value": 3.62
-        },
-        {
-          "date": "2026-07-09",
-          "value": 3.62
-        },
-        {
-          "date": "2026-07-10",
-          "value": 3.62
-        },
         {
           "date": "2026-07-11",
           "value": 3.62
@@ -1233,16 +1221,28 @@
         {
           "date": "2026-12-04",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-05",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-06",
+          "value": 3.89
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.89
         }
       ],
       "latest": {
-        "date": "2026-12-04",
+        "date": "2026-12-07",
         "value": 3.89
       },
       "future_dated_rows_excluded": 0,
       "change_4w": {
-        "from_date": "2026-11-06",
-        "to_date": "2026-12-04",
+        "from_date": "2026-11-09",
+        "to_date": "2026-12-07",
         "difference": 0.01,
         "percent_change": 0.257732
       },
@@ -1253,12 +1253,8 @@
       "frequency": "daily",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2024-01-01",
-      "source_sha256": "a73e7b903dd8395b1b27d77e6667af9d559b388768cda830ee8794d5acd2ca05",
+      "source_sha256": "0da7e98dfb472b4fe4ca30c8a44c48a0018ab0fbbea59dcb437da313602d1636",
       "observations": [
-        {
-          "date": "2026-05-12",
-          "value": 2.82
-        },
         {
           "date": "2026-05-13",
           "value": 2.82
@@ -1854,18 +1850,22 @@
         {
           "date": "2026-12-04",
           "value": 3.55
+        },
+        {
+          "date": "2026-12-07",
+          "value": 3.63
         }
       ],
       "latest": {
-        "date": "2026-12-04",
-        "value": 3.55
+        "date": "2026-12-07",
+        "value": 3.63
       },
       "future_dated_rows_excluded": 0,
       "change_4w": {
-        "from_date": "2026-11-06",
-        "to_date": "2026-12-04",
-        "difference": 0.13,
-        "percent_change": 3.80117
+        "from_date": "2026-11-09",
+        "to_date": "2026-12-07",
+        "difference": 0.29,
+        "percent_change": 8.682635
       },
       "stale": false
     },
@@ -1874,12 +1874,8 @@
       "frequency": "daily",
       "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
       "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2024-01-01",
-      "source_sha256": "e8bf3174532d67e7361844cd96b306922b19e7e09ae3d8ffe19c9166f93538bc",
+      "source_sha256": "c51bc54c4752cbdc544f6d8a74a73eecd4c44c4d268b64c60caaf2b12d7e9c1f",
       "observations": [
-        {
-          "date": "2026-05-12",
-          "value": 0.77
-        },
         {
           "date": "2026-05-13",
           "value": 0.76
@@ -2475,18 +2471,22 @@
         {
           "date": "2026-12-04",
           "value": 0.94
+        },
+        {
+          "date": "2026-12-07",
+          "value": 0.96
         }
       ],
       "latest": {
-        "date": "2026-12-04",
-        "value": 0.94
+        "date": "2026-12-07",
+        "value": 0.96
       },
       "future_dated_rows_excluded": 0,
       "change_4w": {
-        "from_date": "2026-11-06",
-        "to_date": "2026-12-04",
-        "difference": 0.01,
-        "percent_change": 1.075269
+        "from_date": "2026-11-09",
+        "to_date": "2026-12-07",
+        "difference": 0.05,
+        "percent_change": 5.494505
       },
       "stale": false
     },
@@ -3737,12 +3737,8 @@
       "frequency": "daily",
       "source_url": "https://fred.stlouisfed.org/series/IORB",
       "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2024-01-01",
-      "source_sha256": "23d3c2ea9bf69a79a58d87e16f643f8f15d37d370550a0edfc3d2611384bbc52",
+      "source_sha256": "4a1548ad1a71f48c662817b1d6478207038a4e6fae7305b05642d1e849d89d56",
       "observations": [
-        {
-          "date": "2026-07-12",
-          "value": 3.65
-        },
         {
           "date": "2026-07-13",
           "value": 3.65
@@ -4338,16 +4334,20 @@
         {
           "date": "2026-12-08",
           "value": 3.9
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.9
         }
       ],
       "latest": {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "value": 3.9
       },
       "future_dated_rows_excluded": 0,
       "change_4w": {
-        "from_date": "2026-11-10",
-        "to_date": "2026-12-08",
+        "from_date": "2026-11-11",
+        "to_date": "2026-12-09",
         "difference": 0.0,
         "percent_change": 0.0
       },
@@ -5600,12 +5600,8 @@
       "frequency": "daily",
       "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
       "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD&cosd=2024-01-01",
-      "source_sha256": "a3b4f288d26dd1ca71db0966f0895da361e53e2657d392178ca14432cdfb32e7",
+      "source_sha256": "ac17471e2ff3c3c1d41d8740f6455d0c1a8a6f5a011b890f218aa8c4556e1cc8",
       "observations": [
-        {
-          "date": "2026-05-01",
-          "value": 0.607
-        },
         {
           "date": "2026-05-04",
           "value": 0.618
@@ -6201,18 +6197,22 @@
         {
           "date": "2026-12-07",
           "value": 0.686
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0.481
         }
       ],
       "latest": {
-        "date": "2026-12-07",
-        "value": 0.686
+        "date": "2026-12-08",
+        "value": 0.481
       },
       "future_dated_rows_excluded": 0,
       "change_4w": {
-        "from_date": "2026-11-09",
-        "to_date": "2026-12-07",
-        "difference": 0.434,
-        "percent_change": 172.222222
+        "from_date": "2026-11-10",
+        "to_date": "2026-12-08",
+        "difference": 0.329,
+        "percent_change": 216.447368
       },
       "stale": false
     }
@@ -6224,6 +6224,6 @@
     "missing_or_stale": [],
     "signals": []
   },
-  "snapshot_path": "data/official/fred-liquidity/d843be90a1a6c759.json",
-  "snapshot_sha256": "18527cf6ab60468adf3a7bb970714e03b2eb9e0e459089fa2c5f431b08c5f744"
+  "snapshot_path": "data/official/fred-liquidity/9fcdb9fcc9018e04.json",
+  "snapshot_sha256": "c1284f8c0315a425bdb28da524615099bf30ca5e4275aff904cf6882326b8852"
 }
