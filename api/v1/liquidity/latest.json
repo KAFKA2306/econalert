@@ -2,21 +2,17 @@
   "schema_version": 1,
   "publisher": "Federal Reserve Bank of St. Louis (FRED); individual source publishers vary",
   "dataset": "US financial market liquidity observations",
-  "retrieved_at": "2026-12-09T00:50:11.033915+00:00",
-  "observation_cutoff": "2026-12-09",
-  "source_signature": "9fcdb9fcc9018e0447a91251b3dfb3687af8f01eaa90d5c4c22efb526c8bbe0c",
+  "retrieved_at": "2026-12-10T05:06:51.969673+00:00",
+  "observation_cutoff": "2026-12-10",
+  "source_signature": "fc9f1014693a5726bc3c1997376a229cdac75cdf856bc6275518280ee118b5e6",
   "series": {
     "SOFR": {
       "unit": "percent",
       "frequency": "daily",
       "source_url": "https://fred.stlouisfed.org/series/SOFR",
       "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2024-01-01",
-      "source_sha256": "7f8bb5074521f4cf7d7ed792ebc3b351271409077b24891493ee302f04c59c19",
+      "source_sha256": "632c46a8543db7fa02fbb958cec63d4f252479f13a7a6a197a3ca81bc7779370",
       "observations": [
-        {
-          "date": "2026-05-01",
-          "value": 3.64
-        },
         {
           "date": "2026-05-04",
           "value": 3.63
@@ -612,18 +608,22 @@
         {
           "date": "2026-12-07",
           "value": 3.91
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.91
         }
       ],
       "latest": {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "value": 3.91
       },
       "future_dated_rows_excluded": 0,
       "change_4w": {
-        "from_date": "2026-11-09",
-        "to_date": "2026-12-07",
-        "difference": 0.03,
-        "percent_change": 0.773196
+        "from_date": "2026-11-10",
+        "to_date": "2026-12-08",
+        "difference": 0.02,
+        "percent_change": 0.514139
       },
       "stale": false
     },
@@ -632,12 +632,8 @@
       "frequency": "daily",
       "source_url": "https://fred.stlouisfed.org/series/DFF",
       "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2024-01-01",
-      "source_sha256": "03de9989fa68c942554fa4a4a10b2b8cbecdffe9a0ffee6e04d3eb1e55eff289",
+      "source_sha256": "910bbbc382d8a38ca321efc19d5f47b58de6e53303728f5b6ad03367609306d1",
       "observations": [
-        {
-          "date": "2026-07-11",
-          "value": 3.62
-        },
         {
           "date": "2026-07-12",
           "value": 3.62
@@ -1233,16 +1229,20 @@
         {
           "date": "2026-12-07",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.89
         }
       ],
       "latest": {
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "value": 3.89
       },
       "future_dated_rows_excluded": 0,
       "change_4w": {
-        "from_date": "2026-11-09",
-        "to_date": "2026-12-07",
+        "from_date": "2026-11-10",
+        "to_date": "2026-12-08",
         "difference": 0.01,
         "percent_change": 0.257732
       },
@@ -1253,12 +1253,8 @@
       "frequency": "daily",
       "source_url": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2024-01-01",
-      "source_sha256": "0da7e98dfb472b4fe4ca30c8a44c48a0018ab0fbbea59dcb437da313602d1636",
+      "source_sha256": "97bbda3b484fc16b1095787008735bf21489c9bb715b1d65a6f8f944852f63f9",
       "observations": [
-        {
-          "date": "2026-05-13",
-          "value": 2.82
-        },
         {
           "date": "2026-05-14",
           "value": 2.76
@@ -1854,18 +1850,22 @@
         {
           "date": "2026-12-07",
           "value": 3.63
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.6
         }
       ],
       "latest": {
-        "date": "2026-12-07",
-        "value": 3.63
+        "date": "2026-12-08",
+        "value": 3.6
       },
       "future_dated_rows_excluded": 0,
       "change_4w": {
-        "from_date": "2026-11-09",
-        "to_date": "2026-12-07",
-        "difference": 0.29,
-        "percent_change": 8.682635
+        "from_date": "2026-11-10",
+        "to_date": "2026-12-08",
+        "difference": 0.3,
+        "percent_change": 9.090909
       },
       "stale": false
     },
@@ -1874,12 +1874,8 @@
       "frequency": "daily",
       "source_url": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
       "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLC0A0CM&cosd=2024-01-01",
-      "source_sha256": "c51bc54c4752cbdc544f6d8a74a73eecd4c44c4d268b64c60caaf2b12d7e9c1f",
+      "source_sha256": "4cde8c23f3498d837c9a918841011c5115cc9c80e9b1f92666e2f86394a77706",
       "observations": [
-        {
-          "date": "2026-05-13",
-          "value": 0.76
-        },
         {
           "date": "2026-05-14",
           "value": 0.76
@@ -2475,18 +2471,22 @@
         {
           "date": "2026-12-07",
           "value": 0.96
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0.95
         }
       ],
       "latest": {
-        "date": "2026-12-07",
-        "value": 0.96
+        "date": "2026-12-08",
+        "value": 0.95
       },
       "future_dated_rows_excluded": 0,
       "change_4w": {
-        "from_date": "2026-11-09",
-        "to_date": "2026-12-07",
+        "from_date": "2026-11-10",
+        "to_date": "2026-12-08",
         "difference": 0.05,
-        "percent_change": 5.494505
+        "percent_change": 5.555556
       },
       "stale": false
     },
@@ -3116,63 +3116,59 @@
       "frequency": "weekly",
       "source_url": "https://fred.stlouisfed.org/series/STLFSI4",
       "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4&cosd=2024-01-01",
-      "source_sha256": "3491d051132c292e9373dfda24e054332c313ebb5cc2c1461bc1d8ad0322ef83",
+      "source_sha256": "e473c0845df568aa04799a5f1d0d8340c3252b73b9d139e1a9d5cfc356880b71",
       "observations": [
         {
-          "date": "2024-01-19",
-          "value": -0.8061
-        },
-        {
           "date": "2024-01-26",
-          "value": -0.8261
+          "value": -0.8262
         },
         {
           "date": "2024-02-02",
-          "value": -0.7401
+          "value": -0.7391
         },
         {
           "date": "2024-02-09",
-          "value": -0.601
+          "value": -0.6018
         },
         {
           "date": "2024-02-16",
-          "value": -0.6446
+          "value": -0.6454
         },
         {
           "date": "2024-02-23",
-          "value": -0.6676
+          "value": -0.6678
         },
         {
           "date": "2024-03-01",
-          "value": -0.7813
+          "value": -0.781
         },
         {
           "date": "2024-03-08",
-          "value": -0.776
+          "value": -0.7751
         },
         {
           "date": "2024-03-15",
-          "value": -0.9205
+          "value": -0.9209
         },
         {
           "date": "2024-03-22",
-          "value": -0.9379
+          "value": -0.9383
         },
         {
           "date": "2024-03-29",
-          "value": -0.9225
+          "value": -0.922
         },
         {
           "date": "2024-04-05",
-          "value": -0.8457
+          "value": -0.8465
         },
         {
           "date": "2024-04-12",
-          "value": -0.7947
+          "value": -0.7954
         },
         {
           "date": "2024-04-19",
-          "value": -0.4209
+          "value": -0.4219
         },
         {
           "date": "2024-04-26",
@@ -3180,71 +3176,71 @@
         },
         {
           "date": "2024-05-03",
-          "value": -0.8192
+          "value": -0.8189
         },
         {
           "date": "2024-05-10",
-          "value": -0.9063
+          "value": -0.9054
         },
         {
           "date": "2024-05-17",
-          "value": -0.8984
+          "value": -0.898
         },
         {
           "date": "2024-05-24",
-          "value": -0.955
+          "value": -0.9552
         },
         {
           "date": "2024-05-31",
-          "value": -0.8499
+          "value": -0.8506
         },
         {
           "date": "2024-06-07",
-          "value": -0.8235
+          "value": -0.8221
         },
         {
           "date": "2024-06-14",
-          "value": -0.8604
+          "value": -0.8602
         },
         {
           "date": "2024-06-21",
-          "value": -0.8194
+          "value": -0.819
         },
         {
           "date": "2024-06-28",
-          "value": -0.8306
+          "value": -0.8309
         },
         {
           "date": "2024-07-05",
-          "value": -0.8261
+          "value": -0.8267
         },
         {
           "date": "2024-07-12",
-          "value": -0.8136
+          "value": -0.8125
         },
         {
           "date": "2024-07-19",
-          "value": -0.6529
+          "value": -0.6525
         },
         {
           "date": "2024-07-26",
-          "value": -0.617
+          "value": -0.6173
         },
         {
           "date": "2024-08-02",
-          "value": -0.3195
+          "value": -0.318
         },
         {
           "date": "2024-08-09",
-          "value": -0.1448
+          "value": -0.1437
         },
         {
           "date": "2024-08-16",
-          "value": -0.725
+          "value": -0.7247
         },
         {
           "date": "2024-08-23",
-          "value": -0.6336
+          "value": -0.633
         },
         {
           "date": "2024-08-30",
@@ -3252,39 +3248,39 @@
         },
         {
           "date": "2024-09-06",
-          "value": -0.3765
+          "value": -0.3758
         },
         {
           "date": "2024-09-13",
-          "value": -0.2989
+          "value": -0.298
         },
         {
           "date": "2024-09-20",
-          "value": -0.4325
+          "value": -0.4323
         },
         {
           "date": "2024-09-27",
-          "value": -0.265
+          "value": -0.2653
         },
         {
           "date": "2024-10-04",
-          "value": -0.6066
+          "value": -0.6072
         },
         {
           "date": "2024-10-11",
-          "value": -0.5935
+          "value": -0.595
         },
         {
           "date": "2024-10-18",
-          "value": -0.5231
+          "value": -0.523
         },
         {
           "date": "2024-10-25",
-          "value": -0.3851
+          "value": -0.3862
         },
         {
           "date": "2024-11-01",
-          "value": -0.288
+          "value": -0.2883
         },
         {
           "date": "2024-11-08",
@@ -3292,39 +3288,39 @@
         },
         {
           "date": "2024-11-15",
-          "value": -0.7967
+          "value": -0.7973
         },
         {
           "date": "2024-11-22",
-          "value": -0.6034
+          "value": -0.6033
         },
         {
           "date": "2024-11-29",
-          "value": -0.5992
+          "value": -0.5981
         },
         {
           "date": "2024-12-06",
-          "value": -0.5153
+          "value": -0.5147
         },
         {
           "date": "2024-12-13",
-          "value": -0.576
+          "value": -0.5766
         },
         {
           "date": "2024-12-20",
-          "value": -0.4985
+          "value": -0.4996
         },
         {
           "date": "2024-12-27",
-          "value": -0.6203
+          "value": -0.6209
         },
         {
           "date": "2025-01-03",
-          "value": -0.61
+          "value": -0.6098
         },
         {
           "date": "2025-01-10",
-          "value": -0.7969
+          "value": -0.7976
         },
         {
           "date": "2025-01-17",
@@ -3332,139 +3328,139 @@
         },
         {
           "date": "2025-01-24",
-          "value": -0.9603
+          "value": -0.9597
         },
         {
           "date": "2025-01-31",
-          "value": -0.7479
+          "value": -0.7473
         },
         {
           "date": "2025-02-07",
-          "value": -0.7718
+          "value": -0.7715
         },
         {
           "date": "2025-02-14",
-          "value": -0.8238
+          "value": -0.8241
         },
         {
           "date": "2025-02-21",
-          "value": -0.7498
+          "value": -0.7496
         },
         {
           "date": "2025-02-28",
-          "value": -0.432
+          "value": -0.4305
         },
         {
           "date": "2025-03-07",
-          "value": -0.3417
+          "value": -0.3414
         },
         {
           "date": "2025-03-14",
-          "value": -0.206
+          "value": -0.2061
         },
         {
           "date": "2025-03-21",
-          "value": -0.6329
+          "value": -0.6328
         },
         {
           "date": "2025-03-28",
-          "value": -0.6169
+          "value": -0.6173
         },
         {
           "date": "2025-04-04",
-          "value": 0.1197
+          "value": 0.121
         },
         {
           "date": "2025-04-11",
-          "value": 0.5823
+          "value": 0.5809
         },
         {
           "date": "2025-04-18",
-          "value": -0.1834
+          "value": -0.1831
         },
         {
           "date": "2025-04-25",
-          "value": -0.2527
+          "value": -0.2525
         },
         {
           "date": "2025-05-02",
-          "value": -0.3216
+          "value": -0.3206
         },
         {
           "date": "2025-05-09",
-          "value": -0.4634
+          "value": -0.4641
         },
         {
           "date": "2025-05-16",
-          "value": -0.8924
+          "value": -0.8932
         },
         {
           "date": "2025-05-23",
-          "value": -0.4928
+          "value": -0.4929
         },
         {
           "date": "2025-05-30",
-          "value": -0.5212
+          "value": -0.5205
         },
         {
           "date": "2025-06-06",
-          "value": -0.7959
+          "value": -0.7957
         },
         {
           "date": "2025-06-13",
-          "value": -0.772
+          "value": -0.7718
         },
         {
           "date": "2025-06-20",
-          "value": -0.6411
+          "value": -0.6409
         },
         {
           "date": "2025-06-27",
-          "value": -0.6866
+          "value": -0.6857
         },
         {
           "date": "2025-07-04",
-          "value": -0.8683
+          "value": -0.8681
         },
         {
           "date": "2025-07-11",
-          "value": -0.7501
+          "value": -0.7508
         },
         {
           "date": "2025-07-18",
-          "value": -0.7128
+          "value": -0.7132
         },
         {
           "date": "2025-07-25",
-          "value": -0.7883
+          "value": -0.7878
         },
         {
           "date": "2025-08-01",
-          "value": -0.6712
+          "value": -0.6708
         },
         {
           "date": "2025-08-08",
-          "value": -0.5564
+          "value": -0.5556
         },
         {
           "date": "2025-08-15",
-          "value": -0.8146
+          "value": -0.8148
         },
         {
           "date": "2025-08-22",
-          "value": -0.748
+          "value": -0.7482
         },
         {
           "date": "2025-08-29",
-          "value": -0.5991
+          "value": -0.5988
         },
         {
           "date": "2025-09-05",
-          "value": -0.414
+          "value": -0.4138
         },
         {
           "date": "2025-09-12",
-          "value": -0.5501
+          "value": -0.549
         },
         {
           "date": "2025-09-19",
@@ -3472,31 +3468,31 @@
         },
         {
           "date": "2025-09-26",
-          "value": -0.5344
+          "value": -0.5348
         },
         {
           "date": "2025-10-03",
-          "value": -0.4883
+          "value": -0.488
         },
         {
           "date": "2025-10-10",
-          "value": -0.4797
+          "value": -0.4798
         },
         {
           "date": "2025-10-17",
-          "value": -0.3547
+          "value": -0.3539
         },
         {
           "date": "2025-10-24",
-          "value": -0.5005
+          "value": -0.5002
         },
         {
           "date": "2025-10-31",
-          "value": -0.4581
+          "value": -0.4586
         },
         {
           "date": "2025-11-07",
-          "value": -0.3108
+          "value": -0.3115
         },
         {
           "date": "2025-11-14",
@@ -3504,27 +3500,27 @@
         },
         {
           "date": "2025-11-21",
-          "value": -0.1237
+          "value": -0.1236
         },
         {
           "date": "2025-11-28",
-          "value": -0.3798
+          "value": -0.3791
         },
         {
           "date": "2025-12-05",
-          "value": -0.4204
+          "value": -0.4209
         },
         {
           "date": "2025-12-12",
-          "value": -0.3526
+          "value": -0.3529
         },
         {
           "date": "2025-12-19",
-          "value": -0.328
+          "value": -0.3278
         },
         {
           "date": "2025-12-26",
-          "value": -0.5698
+          "value": -0.5697
         },
         {
           "date": "2026-01-02",
@@ -3532,7 +3528,7 @@
         },
         {
           "date": "2026-01-09",
-          "value": -0.6539
+          "value": -0.654
         },
         {
           "date": "2026-01-16",
@@ -3540,55 +3536,55 @@
         },
         {
           "date": "2026-01-23",
-          "value": -0.7054
+          "value": -0.7057
         },
         {
           "date": "2026-01-30",
-          "value": -0.6663
+          "value": -0.666
         },
         {
           "date": "2026-02-06",
-          "value": -0.6481
+          "value": -0.6482
         },
         {
           "date": "2026-02-13",
-          "value": -0.6024
+          "value": -0.6015
         },
         {
           "date": "2026-02-20",
-          "value": -0.4757
+          "value": -0.4753
         },
         {
           "date": "2026-02-27",
-          "value": -0.4309
+          "value": -0.4306
         },
         {
           "date": "2026-03-06",
-          "value": -0.4256
+          "value": -0.4262
         },
         {
           "date": "2026-03-13",
-          "value": -0.2976
+          "value": -0.2984
         },
         {
           "date": "2026-03-20",
-          "value": -0.3623
+          "value": -0.3628
         },
         {
           "date": "2026-03-27",
-          "value": -0.1766
+          "value": -0.1771
         },
         {
           "date": "2026-04-03",
-          "value": -0.225
+          "value": -0.2245
         },
         {
           "date": "2026-04-10",
-          "value": -0.6335
+          "value": -0.6333
         },
         {
           "date": "2026-04-17",
-          "value": -0.7442
+          "value": -0.7439
         },
         {
           "date": "2026-04-24",
@@ -3596,55 +3592,55 @@
         },
         {
           "date": "2026-05-01",
-          "value": -0.667
+          "value": -0.6675
         },
         {
           "date": "2026-05-08",
-          "value": -0.755
+          "value": -0.7551
         },
         {
           "date": "2026-05-15",
-          "value": -0.7368
+          "value": -0.7372
         },
         {
           "date": "2026-05-22",
-          "value": -0.7576
+          "value": -0.7582
         },
         {
           "date": "2026-05-29",
-          "value": -0.6726
+          "value": -0.6717
         },
         {
           "date": "2026-06-05",
-          "value": -0.8625
+          "value": -0.8626
         },
         {
           "date": "2026-06-12",
-          "value": -0.7648
+          "value": -0.7649
         },
         {
           "date": "2026-06-19",
-          "value": -0.947
+          "value": -0.9466
         },
         {
           "date": "2026-06-26",
-          "value": -0.6398
+          "value": -0.6396
         },
         {
           "date": "2026-07-03",
-          "value": -0.7204
+          "value": -0.7205
         },
         {
           "date": "2026-07-10",
-          "value": -0.8816
+          "value": -0.8823
         },
         {
           "date": "2026-07-17",
-          "value": -0.6978
+          "value": -0.698
         },
         {
           "date": "2026-07-24",
-          "value": -0.8255
+          "value": -0.8261
         },
         {
           "date": "2026-07-31",
@@ -3652,11 +3648,11 @@
         },
         {
           "date": "2026-08-07",
-          "value": -0.7659
+          "value": -0.7658
         },
         {
           "date": "2026-08-14",
-          "value": -0.8258
+          "value": -0.826
         },
         {
           "date": "2026-08-21",
@@ -3664,51 +3660,51 @@
         },
         {
           "date": "2026-08-28",
-          "value": -0.8487
+          "value": -0.8484
         },
         {
           "date": "2026-09-04",
-          "value": -0.7891
+          "value": -0.7898
         },
         {
           "date": "2026-09-11",
-          "value": -0.8477
+          "value": -0.8483
         },
         {
           "date": "2026-09-18",
-          "value": -0.7001
+          "value": -0.7008
         },
         {
           "date": "2026-09-25",
-          "value": -0.806
+          "value": -0.8065
         },
         {
           "date": "2026-10-02",
-          "value": -0.4619
+          "value": -0.4632
         },
         {
           "date": "2026-10-09",
-          "value": -0.7198
+          "value": -0.7197
         },
         {
           "date": "2026-10-16",
-          "value": -0.6329
+          "value": -0.6321
         },
         {
           "date": "2026-10-23",
-          "value": -0.5832
+          "value": -0.5826
         },
         {
           "date": "2026-10-30",
-          "value": -0.5213
+          "value": -0.5206
         },
         {
           "date": "2026-11-06",
-          "value": -0.4905
+          "value": -0.4898
         },
         {
           "date": "2026-11-13",
-          "value": -0.8652
+          "value": -0.8661
         },
         {
           "date": "2026-11-20",
@@ -3716,18 +3712,22 @@
         },
         {
           "date": "2026-11-27",
-          "value": -0.143
+          "value": -0.1419
+        },
+        {
+          "date": "2026-12-04",
+          "value": -0.4519
         }
       ],
       "latest": {
-        "date": "2026-11-27",
-        "value": -0.143
+        "date": "2026-12-04",
+        "value": -0.4519
       },
       "future_dated_rows_excluded": 0,
       "change_4w": {
-        "from_date": "2026-10-30",
-        "to_date": "2026-11-27",
-        "difference": 0.3783,
+        "from_date": "2026-11-06",
+        "to_date": "2026-12-04",
+        "difference": 0.0379,
         "percent_change": null
       },
       "stale": false
@@ -3737,12 +3737,8 @@
       "frequency": "daily",
       "source_url": "https://fred.stlouisfed.org/series/IORB",
       "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2024-01-01",
-      "source_sha256": "4a1548ad1a71f48c662817b1d6478207038a4e6fae7305b05642d1e849d89d56",
+      "source_sha256": "2f5d01c964abaa85cc6af70b5654f2ec4f5142abc2b0d1631fc1ca05a514fd7a",
       "observations": [
-        {
-          "date": "2026-07-13",
-          "value": 3.65
-        },
         {
           "date": "2026-07-14",
           "value": 3.65
@@ -4338,18 +4334,22 @@
         {
           "date": "2026-12-09",
           "value": 3.9
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.15
         }
       ],
       "latest": {
-        "date": "2026-12-09",
-        "value": 3.9
+        "date": "2026-12-10",
+        "value": 4.15
       },
       "future_dated_rows_excluded": 0,
       "change_4w": {
-        "from_date": "2026-11-11",
-        "to_date": "2026-12-09",
-        "difference": 0.0,
-        "percent_change": 0.0
+        "from_date": "2026-11-12",
+        "to_date": "2026-12-10",
+        "difference": 0.25,
+        "percent_change": 6.410256
       },
       "stale": false
     },
@@ -5600,12 +5600,8 @@
       "frequency": "daily",
       "source_url": "https://fred.stlouisfed.org/series/RRPONTSYD",
       "download_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD&cosd=2024-01-01",
-      "source_sha256": "ac17471e2ff3c3c1d41d8740f6455d0c1a8a6f5a011b890f218aa8c4556e1cc8",
+      "source_sha256": "c2d1e31a28f50de5ef4817a79417bbb68d143165d247242263692c85fd24e132",
       "observations": [
-        {
-          "date": "2026-05-04",
-          "value": 0.618
-        },
         {
           "date": "2026-05-05",
           "value": 1.122
@@ -6201,18 +6197,22 @@
         {
           "date": "2026-12-08",
           "value": 0.481
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0.281
         }
       ],
       "latest": {
-        "date": "2026-12-08",
-        "value": 0.481
+        "date": "2026-12-09",
+        "value": 0.281
       },
       "future_dated_rows_excluded": 0,
       "change_4w": {
         "from_date": "2026-11-10",
-        "to_date": "2026-12-08",
-        "difference": 0.329,
-        "percent_change": 216.447368
+        "to_date": "2026-12-09",
+        "difference": 0.129,
+        "percent_change": 84.868421
       },
       "stale": false
     }
@@ -6224,6 +6224,6 @@
     "missing_or_stale": [],
     "signals": []
   },
-  "snapshot_path": "data/official/fred-liquidity/9fcdb9fcc9018e04.json",
-  "snapshot_sha256": "c1284f8c0315a425bdb28da524615099bf30ca5e4275aff904cf6882326b8852"
+  "snapshot_path": "data/official/fred-liquidity/fc9f1014693a5726.json",
+  "snapshot_sha256": "78279773d56f0ef10c23bc4cfe70c931579d7999952c69d25b838f520923a4cb"
 }
