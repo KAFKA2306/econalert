@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-04T08:41:06.994212+00:00",
+  "retrieved_at": "2026-12-11T07:18:54.765422+00:00",
   "corporate_profit_share": {
     "period": "2026-Q3",
     "corporate_profits_billion_usd_saar": 4915.491,
@@ -11,27 +11,27 @@
   },
   "nonfarm_business": {
     "period": "2026-Q3",
-    "labor_productivity_yoy_pct": 2.1,
-    "labor_productivity_qoq_annualized_pct": 3.6,
-    "hourly_compensation_yoy_pct": 4.5,
-    "hourly_compensation_qoq_annualized_pct": 2.9,
-    "unit_labor_costs_yoy_pct": 2.4,
-    "unit_labor_costs_qoq_annualized_pct": -0.7,
-    "value_added_output_price_yoy_pct": 4.1,
-    "value_added_output_price_qoq_annualized_pct": 2.0,
-    "labor_share_yoy_log_approx_pct": -1.7,
-    "labor_share_yoy_from_rounded_rates_pct": -1.633045
+    "labor_productivity_yoy_pct": 2.4,
+    "labor_productivity_qoq_annualized_pct": 4.9,
+    "hourly_compensation_yoy_pct": 4.2,
+    "hourly_compensation_qoq_annualized_pct": 2.8,
+    "unit_labor_costs_yoy_pct": 1.8,
+    "unit_labor_costs_qoq_annualized_pct": -2.0,
+    "value_added_output_price_yoy_pct": 3.9,
+    "value_added_output_price_qoq_annualized_pct": 1.6,
+    "labor_share_yoy_log_approx_pct": -2.1,
+    "labor_share_yoy_from_rounded_rates_pct": -2.021174
   },
   "nonfinancial_corporations": {
-    "period": "2026-Q2",
-    "labor_productivity_yoy_pct": 3.6,
-    "labor_productivity_qoq_annualized_pct": 3.4,
-    "unit_labor_costs_yoy_pct": 0.8,
-    "unit_labor_costs_qoq_annualized_pct": -0.4,
-    "value_added_output_price_yoy_pct": 3.8,
-    "value_added_output_price_qoq_annualized_pct": 5.9,
-    "unit_profits_yoy_pct": 15.9,
-    "unit_profits_qoq_annualized_pct": 39.1
+    "period": "2026-Q3",
+    "labor_productivity_yoy_pct": 5.0,
+    "labor_productivity_qoq_annualized_pct": 8.9,
+    "unit_labor_costs_yoy_pct": -0.8,
+    "unit_labor_costs_qoq_annualized_pct": -4.9,
+    "value_added_output_price_yoy_pct": 2.6,
+    "value_added_output_price_qoq_annualized_pct": -0.4,
+    "unit_profits_yoy_pct": 18.7,
+    "unit_profits_qoq_annualized_pct": 16.9
   },
-  "source_fingerprint_sha256": "ba0da494d404da5173dd4169c5291e997011c03b6d83eb4dd51b265238eaaa62"
+  "source_fingerprint_sha256": "3877dda3b5a760b99eaccdeb2b8d6b34698cd730fe6667811b6e94c93e121fe5"
 }
