@@ -35,7 +35,7 @@ th{background:#f8faf7;color:var(--muted);font-size:.8rem}td small{display:block;
 <p class="muted small">FREDのグラフCSVを自動取得しています。CSVは公開ダウンロード形式であり、変更時には値を推測せずエラーを記録します。社債OASの原提供元はICE BofAです。</p></section>
 </main><footer><div class="inner">一次観測の比較であり、投資助言ではありません。</div></footer>
 <script>
-const labels={SOFR:'SOFR',DFF:'実効FF金利',BAMLH0A0HYM2:'ハイイールド債OAS',BAMLC0A0CM:'投資適格債OAS',WRESBAL:'銀行準備預金',STLFSI4:'金融ストレス指数',IORB:'準備預金付利',WALCL:'FRB総資産',WTREGEN:'TGA（週平均）',RRPONTSYD:'翌日物RRP'};
+const labels={SOFR:'SOFR',DFF:'実効FF金利',BAMLH0A0HYM2:'ハイイールド債OAS',BAMLC0A0CM:'投資適格債OAS',WRESBAL:'銀行準備預金',STLFSI4:'金融ストレス指数',IORB:'準備預金付利',WALCL:'FRB総資産',WTREGEN:'TGA（週平均）',RRPONTSYD:'翌日物RRP',VIXCLS:'VIX（30日）',VXVCLS:'VIX3M（3カ月）',DFII10:'10年実質金利'};
 const units={percent:'%',million_usd:'百万ドル',million_usd_weekly_average:'百万ドル（週平均）',billion_usd:'十億ドル',index:'指数'};
 const states={normal:'正常',attention:'注意',warning:'警戒',unverified:'未判定'};
 const reasons={'illustrative screen, not an official crisis threshold':'監視用の暫定判定です。公的な金融危機の判定ではありません。','required series missing or stale':'必須指標が未取得または更新遅延のため判定できません。'};

@@ -54,5 +54,23 @@ class LiquidityTest(unittest.TestCase):
             self.assertEqual(json.loads(latest.read_text())["source_signature"], "b" * 64)
 
 
+    def test_freshness_change_preserves_old_snapshot_and_manifest_consistency(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            latest = root / "api/latest.json"
+            first = {"source_signature": "a" * 64, "series": {"SOFR": {"stale": False}},
+                     "assessment": {"status": "normal"}}
+            second = {**first, "series": {"SOFR": {"stale": True}},
+                      "assessment": {"status": "unverified"}}
+            self.assertTrue(mod.store(first, root / "raw", latest))
+            old_path = Path(json.loads(latest.read_text())["snapshot_path"])
+            self.assertTrue(mod.store(second, root / "raw", latest))
+            public = json.loads(latest.read_text())
+            self.assertEqual(json.loads(old_path.read_text()), first)
+            self.assertEqual(json.loads(Path(public["snapshot_path"]).read_text()), second)
+            self.assertNotEqual(Path(public["snapshot_path"]), old_path)
+            self.assertFalse(mod.store(second, root / "raw", latest))
+
+
 if __name__ == "__main__":
     unittest.main()

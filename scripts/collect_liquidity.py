@@ -26,6 +26,9 @@ SERIES = {
     "WALCL": ("million_usd", "weekly", False),
     "WTREGEN": ("million_usd_weekly_average", "weekly", False),
     "RRPONTSYD": ("billion_usd", "daily", False),
+    "VIXCLS": ("index", "daily", False),
+    "VXVCLS": ("index", "daily", False),
+    "DFII10": ("percent", "daily", False),
 }
 
 
@@ -154,10 +157,15 @@ def store(payload: dict, snapshots: Path, latest: Path) -> bool:
                 return False
     snapshots.mkdir(parents=True, exist_ok=True)
     latest.parent.mkdir(parents=True, exist_ok=True)
-    snapshot = snapshots / f"{payload['source_signature'][:16]}.json"
-    if not snapshot.exists():
-        snapshot.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    public = {**payload, "snapshot_path": snapshot.as_posix(), "snapshot_sha256": hashlib.sha256(snapshot.read_bytes()).hexdigest()}
+    raw = (json.dumps(payload, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+    digest = hashlib.sha256(raw).hexdigest()
+    snapshot = snapshots / f"{digest[:16]}.json"
+    if snapshot.exists():
+        if snapshot.read_bytes() != raw:
+            raise ValueError("liquidity snapshot hash-prefix collision")
+    else:
+        snapshot.write_bytes(raw)
+    public = {**payload, "snapshot_path": snapshot.as_posix(), "snapshot_sha256": digest}
     latest.write_text(json.dumps(public, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return True
 
