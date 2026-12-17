@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "source_snapshot": "data/official/us-profit-distribution-current/3877dda3b5a760b9.json",
-  "source_snapshot_sha256": "c85ffd43479499e1edce7eaac6bc13241a4899d49b1efb7a844dac5caee30d57",
-  "retrieved_at": "2026-12-11T07:18:54.765422+00:00",
+  "source_snapshot": "data/official/us-profit-distribution-current/79b22c8e98b4570c.json",
+  "source_snapshot_sha256": "0596a736ba69407005b0a2f43bb296da7a2cddb44a9e0b580110d48061e8971c",
+  "retrieved_at": "2026-12-17T19:21:27.251108+00:00",
   "corporate_profit_period_start": "1947-Q1",
   "corporate_profit_period_end": "2026-Q3",
   "corporate_profit_observation_count": 319,
@@ -13,11 +13,11 @@
   "outputs": {
     "latest.json": {
       "bytes": 105400,
-      "sha256": "7125f42f816cf1a8f10037e079f357e4a047c974f4ae46ebe860cf5b8743af5a"
+      "sha256": "f3c1a210cbac9d2c9194c487f4c1f9ced9657aef570cb407d25b6bcc7be4f567"
     },
     "summary.json": {
       "bytes": 1386,
-      "sha256": "a841dd638dd3a2eb6d10e8ce923688ae1a770c1353e0b9d81e0f9a7fa06618a7"
+      "sha256": "856d3f8855104fbe4e81a76eaa25a4de4202dc440a7ac9b5b86d96aeb02c2d2b"
     },
     "corporate-profit-share.csv": {
       "bytes": 17267,
