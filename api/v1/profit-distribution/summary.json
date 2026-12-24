@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "retrieved_at": "2026-12-17T19:21:27.251108+00:00",
+  "retrieved_at": "2026-12-24T20:16:28.931405+00:00",
   "corporate_profit_share": {
     "period": "2026-Q3",
-    "corporate_profits_billion_usd_saar": 4915.491,
-    "gdi_billion_usd_saar": 33228.451,
-    "corporate_profits_gdi_pct": 14.793019,
-    "corporate_profits_yoy_pct": 21.296861,
-    "gdi_yoy_pct": 6.611224
+    "corporate_profits_billion_usd_saar": 4910.336,
+    "gdi_billion_usd_saar": 33253.631,
+    "corporate_profits_gdi_pct": 14.766315,
+    "corporate_profits_yoy_pct": 21.169654,
+    "gdi_yoy_pct": 6.692013
   },
   "nonfarm_business": {
     "period": "2026-Q3",
@@ -33,5 +33,5 @@
     "unit_profits_yoy_pct": 18.7,
     "unit_profits_qoq_annualized_pct": 16.9
   },
-  "source_fingerprint_sha256": "79b22c8e98b4570c870b8233b2c15544dd8f5ebede77c277a8ac1bf381d1932d"
+  "source_fingerprint_sha256": "f23f4224b8d9d70b16fa9d77d76ff435afa95da33f86a76312968c8e2c23b2bf"
 }
